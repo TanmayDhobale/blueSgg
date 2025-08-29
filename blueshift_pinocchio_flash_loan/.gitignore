@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Rust/Cargo
+/target/
+**/target/
+Cargo.lock
+
+# Solana/Build Artifacts
+**/target/deploy/*.so
+**/target/deploy/*-keypair.json
+**/target/**/.rustc_info.json
+
+# Node (if present in client tools)
+node_modules/
+yarn.lock
+package-lock.json
+
+# Logs
+*.log
+
+# Misc
+*.swp
+*.swo

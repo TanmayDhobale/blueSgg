@@ -1,0 +1,18 @@
+[package]
+name = "slippage-check"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "slippage_check"
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+solana-program = "2.2.1"
+
+[dev-dependencies]
+mollusk-svm = "0.4.1"
+solana-sdk = "2.2.1"
+
+[features]
+test-sbf = []
